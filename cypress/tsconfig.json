@@ -2,8 +2,9 @@
   "compilerOptions": {
     "target": "es6",
     "lib": ["es6", "dom"],
+    "jsx": "react-jsx",
     "sourceMap": true,
     "types": ["cypress", "node"]
   },
-  "include": ["**/*.ts"]
+  "include": ["**/*.ts", "**/*.tsx"]
 }
